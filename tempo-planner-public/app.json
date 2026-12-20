@@ -1,0 +1,71 @@
+{
+  "expo": {
+    "name": "tempo",
+    "slug": "tempo-planner",
+    "version": "1.0.1",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "scheme": "tempo",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.tempo.planner",
+      "buildNumber": "2"
+    },
+    "android": {
+      "package": "com.tempo.planner",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#111827"
+      },
+      "permissions": [
+        "android.permission.POST_NOTIFICATIONS"
+      ],
+      "versionCode": 2
+    },
+    "plugins": [
+      "expo-sqlite",
+      [
+        "expo-notifications",
+        {
+          "color": "#8B7CFF",
+          "defaultChannel": "tempo-reminders",
+          "enableRemoteNotifications": false
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-logo.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#111827",
+          "dark": {
+            "image": "./assets/splash-logo.png",
+            "backgroundColor": "#111827"
+          },
+          "android": {
+            "image": "./assets/splash-logo.png",
+            "imageWidth": 200,
+            "backgroundColor": "#111827"
+          },
+          "ios": {
+            "image": "./assets/splash-logo.png",
+            "imageWidth": 250,
+            "backgroundColor": "#111827"
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": false
+    },
+    "icon": "./assets/icon.png",
+    "description": "Твой день. Твой ритм. Локальный планер и таймер фокуса.",
+    "owner": "kawqru",
+    "extra": {
+      "eas": {
+        "projectId": "5a92a454-7e83-4ff2-b217-ee9ca760472a"
+      }
+    }
+  }
+}
